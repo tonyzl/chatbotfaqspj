@@ -1,0 +1,98 @@
+================================================================================
+MANUAL DE FUNCIONES Y PROCEDIMIENTOS
+PLATAFORMA SAAS - USO INTERNO Y EXTERNO
+Versión 1.0 | Departamento de Producto y Soporte
+================================================================================
+
+
+INTRODUCCIÓN
+────────────────────────────────────────────────────────────────────────────────
+
+Este manual ha sido elaborado con el propósito de orientar tanto a nuevos usuarios como a colaboradores internos sobre el funcionamiento general de la plataforma, sus capacidades, políticas de uso y procedimientos establecidos. El documento cubre los aspectos más relevantes del ciclo de vida del usuario dentro del sistema, desde el registro inicial hasta la gestión avanzada de equipos y la integración con herramientas externas.
+
+Se recomienda leer este manual en su totalidad antes de comenzar a operar la plataforma, especialmente si se trata de un administrador de cuenta o de un responsable técnico dentro de la organización. Este documento es de carácter orientativo y complementa los recursos de ayuda disponibles en nuestro centro de soporte en línea.
+
+
+1. REGISTRO Y GESTIÓN DE CUENTAS
+────────────────────────────────────────────────────────────────────────────────
+
+El proceso de incorporación a la plataforma comienza con la creación de una cuenta de usuario. Para ello, el interesado debe acceder a la página principal del servicio y completar el formulario de registro con su nombre completo, dirección de correo electrónico y una contraseña segura. Una vez enviado el formulario, el sistema enviará automáticamente un correo de verificación a la dirección proporcionada. Es indispensable completar este paso para activar la cuenta y acceder a todas las funcionalidades disponibles.
+
+Para quienes prefieran agilizar el proceso, la plataforma ofrece la posibilidad de registrarse e iniciar sesión usando cuentas externas de Google o Microsoft. Esta opción elimina la necesidad de gestionar una contraseña adicional y simplifica el acceso diario, especialmente en entornos corporativos donde ya se utilizan estos proveedores de identidad.
+
+La gestión de la contraseña es responsabilidad del usuario. En caso de querer actualizarla, el proceso se realiza desde el menú de Configuración, en la sección de Seguridad. Si el usuario ha olvidado su contraseña, puede solicitar un restablecimiento desde la pantalla de inicio de sesión, introduciendo su correo electrónico. El sistema enviará un enlace temporal válido por diez minutos para crear una nueva clave de acceso.
+
+Como medida adicional de protección, todos los usuarios tienen la opción de activar la autenticación de dos factores (2FA). Esta función añade una segunda capa de seguridad al proceso de inicio de sesión, requiriendo un código temporal generado por una aplicación como Google Authenticator o Authy. Se recomienda ampliamente su activación, en especial para cuentas con roles de administrador. En caso de pérdida del dispositivo asociado al 2FA, el equipo de soporte cuenta con un proceso de verificación alternativo para recuperar el acceso.
+
+Cuando un usuario decide dejar de utilizar el servicio, puede solicitar la eliminación permanente de su cuenta desde la configuración de su perfil. Este proceso es irreversible, por lo que se recomienda exportar toda la información relevante con anterioridad. Los datos serán eliminados de los servidores en un plazo máximo de treinta días calendario desde la confirmación de la solicitud.
+
+
+2. PLANES, PRECIOS Y FACTURACIÓN
+────────────────────────────────────────────────────────────────────────────────
+
+La plataforma está disponible en varios niveles de suscripción diseñados para adaptarse a diferentes necesidades y tamaños de organización. Existe un plan gratuito con funcionalidades básicas que no requiere tarjeta de crédito, ideal para usuarios que desean explorar el servicio antes de tomar una decisión. Adicionalmente, se ofrece un período de prueba de catorce días con acceso completo al plan Pro, sin costo ni compromiso de permanencia.
+
+Los planes de pago se facturan de forma mensual o anual. La modalidad anual representa un ahorro del veinte por ciento frente al precio mensual acumulado y el cobro se realiza en un único pago al inicio del período. Los usuarios pueden cambiar de plan en cualquier momento desde la sección de Suscripción en su configuración. En caso de hacer un upgrade, el sistema calcula el costo proporcional al tiempo restante del ciclo actual. Si se realiza un downgrade, el nuevo plan entra en vigor al inicio del siguiente ciclo de facturación.
+
+Se ofrecen descuentos especiales para organizaciones sin fines de lucro, instituciones educativas y startups en etapas tempranas. Las empresas que requieran condiciones específicas, mayor volumen de usuarios o funcionalidades personalizadas pueden solicitar una cotización a medida a través del equipo comercial.
+
+Los métodos de pago aceptados incluyen tarjetas de crédito y débito de las principales redes (Visa, Mastercard, American Express), así como transferencia bancaria para contratos anuales empresariales. Las facturas y comprobantes de pago se encuentran disponibles para descarga en formato PDF desde el historial de facturación en la cuenta. Es posible configurar los datos fiscales de la empresa para que sean incluidos automáticamente en todos los documentos emitidos.
+
+En caso de que un pago falle, el sistema notificará al usuario por correo electrónico y se otorgará un período de gracia de siete días para regularizar la situación sin perder el acceso al servicio. La política de reembolsos cubre los primeros siete días desde la contratación de un plan de pago. Una vez transcurrido ese período, no se realizan devoluciones proporcionales.
+
+
+3. FUNCIONALIDADES DE LA PLATAFORMA
+────────────────────────────────────────────────────────────────────────────────
+
+La plataforma ha sido diseñada para centralizar la gestión de proyectos, equipos y procesos en un único entorno de trabajo. Al ingresar por primera vez, se invita al usuario a crear su primer proyecto o espacio de trabajo, desde donde podrá organizar tareas, documentos, registros y colaboradores.
+
+Una de las funcionalidades más valoradas es el sistema de roles y permisos. Existen cuatro niveles: Administrador, con acceso total y capacidad de gestión de la cuenta; Editor, que puede crear y modificar contenido; Colaborador, que puede añadir comentarios y adjuntos; y Visor, que solo puede consultar la información sin realizar cambios. Esta estructura permite que cada organización adapte los accesos según las responsabilidades de cada miembro del equipo.
+
+La plataforma conserva un historial completo de versiones y cambios en cada registro, con detalle del usuario responsable, la fecha y la hora de cada modificación. Esto permite restaurar versiones anteriores con un solo clic, lo que resulta especialmente útil en entornos donde múltiples personas trabajan sobre los mismos documentos o bases de datos.
+
+Para agilizar los procesos repetitivos, el módulo de automatizaciones permite configurar reglas basadas en eventos disparadores, condiciones y acciones. Por ejemplo, es posible enviar una notificación automática cuando un registro cambia de estado, asignar tareas a ciertos usuarios según criterios definidos, o actualizar campos de forma masiva ante determinadas condiciones. No se requieren conocimientos de programación para utilizar esta funcionalidad.
+
+El módulo de reportes y analíticas ofrece visualizaciones en tiempo real sobre el estado de los proyectos, el rendimiento del equipo y el progreso de los objetivos. Los reportes pueden personalizarse con diferentes tipos de gráficas, filtros y métricas, y programarse para ser enviados automáticamente por correo electrónico a los destinatarios definidos.
+
+La plataforma también permite importar datos desde archivos CSV, Excel, JSON y XML, así como desde herramientas populares como Notion, Airtable y Trello. De igual manera, toda la información puede exportarse en los mismos formatos para ser utilizada en sistemas externos o como respaldo local.
+
+
+4. INTEGRACIONES Y ACCESO VÍA API
+────────────────────────────────────────────────────────────────────────────────
+
+La plataforma cuenta con un ecosistema robusto de integraciones nativas con más de cincuenta herramientas externas, entre las que se incluyen Slack, Microsoft Teams, Google Workspace, Microsoft 365, Salesforce, HubSpot y sistemas de contabilidad y ERP. Para flujos de automatización más avanzados, se ofrece compatibilidad con Zapier y Make (anteriormente Integromat), lo que amplía las posibilidades de conexión prácticamente sin límite.
+
+Para equipos de desarrollo, la plataforma expone una API REST completamente documentada, disponible en el portal para desarrolladores. La autenticación se realiza mediante API Keys o protocolo OAuth 2.0. Cada plan de pago incluye un número determinado de llamadas mensuales a la API, con la posibilidad de ampliar ese límite según las necesidades del proyecto.
+
+Los webhooks permiten recibir notificaciones en tiempo real en sistemas externos cada vez que ocurre un evento específico dentro de la plataforma. Su configuración es sencilla y no requiere intervención técnica avanzada. Existe además un entorno de pruebas (sandbox) para que los equipos de desarrollo puedan experimentar e integrar sin afectar los datos de producción.
+
+Para organizaciones que requieren centralizar la autenticación de sus empleados, la plataforma es compatible con los principales proveedores de SSO corporativo, incluyendo SAML 2.0, Azure Active Directory, Okta y LDAP. Esta funcionalidad está disponible en los planes Enterprise y su configuración es asistida por el equipo técnico de la empresa.
+
+
+5. SEGURIDAD, PRIVACIDAD Y CUMPLIMIENTO LEGAL
+────────────────────────────────────────────────────────────────────────────────
+
+La seguridad de la información es una prioridad fundamental. Todos los datos transmitidos hacia y desde la plataforma viajan cifrados mediante el protocolo TLS 1.3, y la información almacenada en los servidores está protegida con cifrado AES-256. La infraestructura opera bajo estrictos controles de acceso físico y lógico, con monitoreo continuo de amenazas.
+
+La empresa cuenta con certificación SOC 2 Tipo II e ISO 27001, lo que acredita el cumplimiento de estándares internacionales de seguridad de la información. Estos reportes están disponibles bajo acuerdo de confidencialidad para clientes con planes empresariales.
+
+En materia de privacidad, la plataforma cumple plenamente con el Reglamento General de Protección de Datos (GDPR) de la Unión Europea y con la Ley de Privacidad del Consumidor de California (CCPA). Los usuarios tienen derecho a solicitar una copia de sus datos personales o su eliminación en cualquier momento, ya sea desde la configuración de su cuenta o por correo electrónico al equipo de privacidad. Los datos no son vendidos ni compartidos con terceros con fines comerciales.
+
+Los planes Business y Enterprise incluyen registros de auditoría (audit logs) que documentan cada acción realizada dentro de la plataforma: qué usuario la ejecutó, desde qué dirección IP y en qué momento. Estos registros se conservan por doce meses y son accesibles para los administradores de la cuenta en cualquier momento.
+
+
+6. SOPORTE, DISPONIBILIDAD Y ACTUALIZACIONES
+────────────────────────────────────────────────────────────────────────────────
+
+El equipo de soporte está disponible de lunes a viernes en horario extendido a través de chat en vivo y correo electrónico, con tiempos de respuesta garantizados según el plan contratado. Los clientes Enterprise cuentan con soporte prioritario las veinticuatro horas del día, los trescientos sesenta y cinco días del año. Existe también un centro de ayuda en línea con más de quinientos artículos, tutoriales en video y guías paso a paso.
+
+La plataforma garantiza una disponibilidad del 99.9% mensual para todos los planes de pago. El estado del servicio en tiempo real y el historial de incidentes son públicos y pueden consultarse en la página de estado oficial. En caso de que la disponibilidad caiga por debajo del nivel garantizado, se aplican créditos proporcionales al tiempo de inactividad conforme a los términos del SLA.
+
+Las actualizaciones de la plataforma se publican de forma continua: versiones menores cada dos semanas y versiones mayores cada trimestre. Todas las notas de cambio están documentadas en el registro público de versiones. Los usuarios interesados en probar nuevas funcionalidades antes de su lanzamiento oficial pueden inscribirse al programa beta desde la configuración de su cuenta.
+
+Finalmente, el equipo de producto mantiene un roadmap público donde los usuarios pueden consultar las funcionalidades en desarrollo y las planificadas para los próximos trimestres. A través del portal de ideas, cualquier usuario puede proponer mejoras o votar por las sugerencias de otros, contribuyendo activamente a la evolución del producto.
+
+================================================================================
+FIN DEL MANUAL | Versión 1.0
+Para consultas adicionales visite help.empresa.com
+================================================================================
