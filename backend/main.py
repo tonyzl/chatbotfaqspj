@@ -4,6 +4,8 @@ Expone el pipeline de consultas como una API REST.
 """
 
 import os
+import random
+import re
 import sys
 from pathlib import Path
 from typing import List, Any, Dict
@@ -13,6 +15,9 @@ from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 from dotenv import load_dotenv
 from openai import OpenAI
+
+
+
 
 # Añadir src al path para importar módulos locales
 sys.path.insert(0, str(Path(__file__).parent / "src"))
@@ -68,6 +73,18 @@ class ChatResponse(BaseModel):
 
 # ── Endpoints ──────────────────────────────────────────────────────────────────
 
+@app.get("/verificar-pregunta")
+def verificar_pregunta():
+    # Tu lógica aquí...
+    pregunta = select_random_question()
+
+    if not pregunta:
+        return Alerta(tipo="error", mensaje="No se encontró ninguna pregunta.")
+
+    return Alerta(tipo="success", mensaje=f"Pregunta cargada: {pregunta}")
+
+
+
 @app.get("/health")
 def health():
     return {
@@ -89,7 +106,8 @@ def chat(request: ChatRequest):
     user_messages = [m for m in request.messages if m.role == "user"]
     if not user_messages:
         raise HTTPException(status_code=400, detail="No se encontró mensaje del usuario")
-
+    
+    print(f"Recibida pregunta: {user_messages[-1].content}")
     question = user_messages[-1].content
 
     try:

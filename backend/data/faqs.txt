@@ -1,0 +1,200 @@
+1. [veronica] ¿Cómo contacto al equipo de soporte?
+2. [andres906] ¿Dónde puedo consultar las notas de lanzamiento (release notes)?
+3. [jorge] ¿Ofrecen compensación si no se cumple el SLA?
+4. [andrea_ar] ¿Puedo solicitar una copia de todos mis datos almacenados?
+5. [luis] ¿Qué ocurre con los proyectos de un usuario cuando se elimina su cuenta?
+6. [marcela62] ¿Puedo iniciar sesión desde varios dispositivos al mismo tiempo?
+7. [veronica_biz] ¿Ofrecen reembolsos?
+8. [gabriel] ¿Cómo funciona el cobro por uso excedente?
+9. [monica] ¿Cómo configuro políticas de contraseñas para mi organización?
+10. [catalina] ¿Cuál es la política de reembolso?
+11. [alex_pro] ¿Tienen integración con herramientas de contabilidad o ERP?
+12. [claudia_ux] ¿Qué sucede si el servicio cae y pierdo trabajo?
+13. [david_ux] ¿Necesito ingresar una tarjeta de crédito para la prueba gratuita?
+14. [adriana123] ¿Existe un programa beta para probar nuevas funcionalidades antes del lanzamiento oficial?
+15. [alejandra_net] ¿Puedo ver el estado de mi ticket de soporte en tiempo real?
+16. [alex] ¿Dónde encuentro la documentación de la API?
+17. [gabriel] ¿Cómo reporto un error o problema encontrado en la API?
+18. [marcela] ¿La plataforma bloquea mi cuenta después de varios intentos fallidos de inicio de sesión?
+19. [pablo743] ¿Qué pasa si hago downgrade a un plan inferior?
+20. [luis885] ¿Las actualizaciones pueden afectar integraciones o flujos de trabajo existentes?
+21. [pablo_net] ¿Puedo programar el envío automático de reportes?
+22. [monica_ok] ¿Todas las funcionalidades están disponibles en la versión móvil?
+23. [natalia510] ¿Cómo creo y gestiono una cuenta organizacional o empresarial?
+24. [lorena] ¿El soporte está disponible en español?
+25. [alejandra514] ¿Cómo me notifican si hay cambios en los Términos y Condiciones?
+26. [carolina518] ¿Existe integración con Microsoft 365?
+27. [javier] ¿Qué métodos de pago aceptan?
+28. [miguel42] ¿Cuánto tiempo dura el período de prueba gratuito?
+29. [laura] ¿Puedo importar datos desde otras herramientas?
+30. [lorena_ux] ¿Cuál es el SLA (Acuerdo de Nivel de Servicio) garantizado?
+31. [roberto2024] ¿Puedo forzar políticas de seguridad a todos los usuarios de mi organización?
+32. [carolina] ¿Cómo conecto mi cuenta con Slack, Teams u otras herramientas de comunicación?
+33. [paola] ¿Tienen soporte para lectores de pantalla u otras tecnologías asistivas?
+34. [gabriela_01] ¿Cómo cambio el idioma de la interfaz?
+35. [natalia_mx] ¿Dónde están alojados físicamente los servidores?
+36. [daniela749] ¿Puedo usar la plataforma en varios idiomas?
+37. [andres_biz] ¿Cómo gestiono subdominios o espacios de trabajo separados por departamento?
+38. [alex_pro] ¿Cómo desactivo temporalmente el acceso a un usuario sin eliminarlo?
+39. [alejandra] ¿Existe un ambiente de sandbox o pruebas para desarrolladores?
+40. [monica] ¿El costo varía según la cantidad de usuarios activos o usuarios totales?
+41. [alex99] ¿Existe una función de copia de seguridad automática?
+42. [sofia629] ¿Es posible establecer fechas de expiración para los enlaces compartidos?
+43. [fernando2024] ¿Hay descuentos disponibles para estudiantes o instituciones educativas?
+44. [nicolas_ok] ¿Me cobran si supero el límite de almacenamiento de mi plan?
+45. [patricia976] ¿Tienen API pública disponible?
+46. [luis] ¿Los impuestos están incluidos en el precio mostrado?
+47. [lorena362] ¿Cómo puedo votar por funcionalidades que me gustaría ver en el futuro?
+48. [hernando] ¿Existe un inicio de sesión único (SSO) para toda la organización?
+49. [daniela_ok] ¿Puedo establecer cuotas de uso o almacenamiento por usuario?
+50. [gabriela272] ¿Tienen un canal de notificaciones de incidentes o mantenimiento?
+51. [beatriz_ar] ¿Cuándo se realiza el cobro de mi suscripción?
+52. [patricia_ok] ¿Qué estándar de cifrado utilizan?
+53. [alex123] ¿Qué información recopilan sobre el comportamiento de uso?
+54. [sergio631] ¿Cómo configuro flujos de trabajo o automatizaciones?
+55. [carlos605] ¿Con qué frecuencia lanzan nuevas actualizaciones o funcionalidades?
+56. [patricia] ¿Puedo restringir el acceso por dirección IP o ubicación geográfica?
+57. [maria] ¿Tienen un roadmap público del producto?
+58. [jorge42] ¿Existe un panel de administración para gestionar todos los usuarios?
+59. [javier_biz] ¿Qué tipos de roles existen (administrador, editor, visor, etc.)?
+60. [felipe202] ¿Qué tipos de autenticación admite la API (OAuth, API Key, etc.)?
+61. [gabriela2024] ¿Existe comunidad de usuarios o foro donde pueda hacer preguntas?
+62. [felipe991] ¿Puedo tener múltiples usuarios bajo una misma cuenta empresarial?
+63. [patricia_dev] ¿Qué porcentaje de disponibilidad (uptime) ofrecen?
+64. [jorge_pro] ¿Cómo activo la autenticación de dos factores (2FA)?
+65. [valentina99] ¿Cómo gestiono las licencias si necesito agregar más usuarios?
+66. [felipe69] ¿Puedo desactivar el 2FA si ya no lo necesito?
+67. [juan188] ¿La plataforma tiene historial de versiones o cambios?
+68. [veronica123] ¿La plataforma cumple con estándares de accesibilidad (WCAG)?
+69. [beatriz163] ¿Puedo recibir notificaciones por correo electrónico?
+70. [alex_ux] ¿Cómo utilizo los filtros para encontrar información específica?
+71. [sergio] ¿Cuántas automatizaciones puedo crear según mi plan?
+72. [roberto] ¿Cómo elimino mi cuenta permanentemente?
+73. [alex_tech] ¿Comparten mis datos con terceros?
+74. [jorge_co] ¿Puedo pagar con transferencia bancaria?
+75. [nicolas123] ¿La plataforma tiene funciones de reportes y analíticas?
+76. [catalina] ¿Realizan auditorías de seguridad periódicas?
+77. [hernando] ¿Pueden congelar mi precio actual si hay un aumento próximo?
+78. [hernando_dev] ¿Cómo exporto mis datos?
+79. [eduardo280] ¿Puedo ver el historial de actividad de los miembros de mi equipo?
+80. [pablo_pro] ¿Cómo cancelo mi suscripción?
+81. [lorena_ux] ¿Pueden hacer una cotización personalizada para mi empresa?
+82. [claudia] ¿Cómo genero o renuevo mis claves de API?
+83. [camila_biz] ¿Cómo reporto una vulnerabilidad de seguridad?
+84. [martin109] ¿Cómo actualizo mi método de pago?
+85. [hernando806] ¿Cómo funciona la facturación anual vs mensual?
+86. [valentina_ar] ¿Cómo creo mi primer proyecto o espacio de trabajo?
+87. [luis] ¿Cuánto tiempo tarda en llegar el correo de verificación?
+88. [paola_dev] ¿Cómo agrego o elimino miembros de mi equipo?
+89. [lorena_pro] ¿Existen cargos adicionales por usuario que supere el límite del plan?
+90. [jorge_dev] ¿Qué aplicaciones son compatibles con la autenticación de dos factores?
+91. [adriana_tech] ¿Cómo recupero el acceso si perdí mi dispositivo con el 2FA?
+92. [juan] ¿En cuánto tiempo se procesa un reembolso?
+93. [isabella_ux] ¿Cómo personalizo las plantillas disponibles?
+94. [fernando975] ¿Los mantenimientos afectan la disponibilidad del servicio?
+95. [rosa_ux] ¿Tienen videos o webinars de onboarding?
+96. [paola555] ¿Cómo invito a otros usuarios a colaborar en un proyecto?
+97. [adriana] ¿Los cambios realizados sin conexión se sincronizan automáticamente al reconectarse?
+98. [sergio] ¿Cumplen con el Reglamento General de Protección de Datos (GDPR)?
+99. [camila996] ¿Cómo configuro notificaciones dentro de la plataforma?
+100. [diana] ¿Existe función de búsqueda avanzada?
+101. [marcela98] ¿Cómo conecto la plataforma con Zapier o Make (Integromat)?
+102. [javier2024] ¿Tienen un centro de ayuda o base de conocimiento disponible?
+103. [alex_dev] ¿Tienen registros de auditoría (audit logs) de las acciones de los usuarios?
+104. [rafael_dev] ¿Qué pasa si hago upgrade a un plan superior a mitad del ciclo de facturación?
+105. [sofia123] ¿Puedo usar la plataforma sin conexión a internet?
+106. [miguel] ¿Qué hago si olvidé mi contraseña?
+107. [maria_net] ¿La plataforma funciona bien desde el navegador del móvil sin necesidad de instalar la app?
+108. [fernando34] ¿Por cuánto tiempo se conservan los registros de auditoría?
+109. [claudia_01] ¿Las integraciones de terceros tienen acceso a todos mis datos?
+110. [daniela393] ¿Existe soporte prioritario o dedicado para planes empresariales?
+111. [eduardo42] ¿Las facturas son válidas para efectos fiscales?
+112. [andrea816] ¿Cuáles son los tiempos de respuesta garantizados según mi plan?
+113. [oscar_ok] ¿Qué pasa si hay una brecha de seguridad o filtración de datos?
+114. [monica123] ¿En qué formatos puedo importar datos (CSV, Excel, JSON, etc.)?
+115. [miguel] ¿Cómo comparto un archivo o documento con alguien externo?
+116. [adriana544] ¿Existe función de comentarios o notas en los registros?
+117. [valentina_net] ¿Existe soporte técnico especializado para desarrolladores?
+118. [jorge] ¿Dónde puedo ver el estado actual del servicio (status page)?
+119. [catalina_mx] ¿Tienen un programa de Customer Success Manager?
+120. [isabella115] ¿Los datos están cifrados en tránsito y en reposo?
+121. [camila] ¿Cómo consulto el historial de disponibilidad del servicio?
+122. [pablo392] ¿Cómo actualizo mi información de perfil?
+123. [fernando305] ¿Cómo solicito la eliminación de mis datos personales?
+124. [gabriela_ar] ¿Tienen Sub-procesadores de datos declarados?
+125. [mario] ¿Qué sucede con mis datos si elimino mi cuenta?
+126. [isabella] ¿Puedo solicitar una factura con los datos de mi empresa?
+127. [felipe123] ¿Cuáles son los canales de soporte disponibles (chat, correo, teléfono)?
+128. [maria2024] ¿Se integra con plataformas de CRM como Salesforce o HubSpot?
+129. [andrea99] ¿Puedo asignar diferentes roles y permisos a mis colaboradores?
+130. [david_ok] ¿Tienen SDK disponibles para diferentes lenguajes de programación?
+131. [sofia99] ¿Con cuántos días de gracia cuento si mi pago falla?
+132. [juan_pro] ¿Existe modo oscuro o personalización de interfaz?
+133. [diego] ¿Qué requisitos necesito para registrarme en la plataforma?
+134. [monica_ar] ¿Puedo tener múltiples equipos dentro de una misma organización?
+135. [adriana_tech] ¿Puedo exportar mis datos antes de cancelar?
+136. [andres274] ¿Puedo gestionar los permisos de acceso de forma centralizada?
+137. [hernando_net] ¿Cómo puedo crear una cuenta nueva?
+138. [antonio691] ¿Cuánto tiempo tardan en responder una solicitud de soporte?
+139. [gabriela_net] ¿Qué sucede si falla el pago de mi suscripción?
+140. [gabriel42] ¿Cómo envío sugerencias o solicitudes de nuevas funcionalidades?
+141. [javier] ¿Cómo restauro una versión anterior de un documento o registro?
+142. [natalia] ¿Dónde puedo descargar mis facturas o comprobantes de pago?
+143. [diego] ¿Tienen webhooks disponibles? ¿Cómo los configuro?
+144. [isabella519] ¿Cuántos proyectos puedo tener activos simultáneamente?
+145. [antonio_co] ¿Pueden firmar un Acuerdo de Procesamiento de Datos (DPA) con mi empresa?
+146. [jorge577] ¿Existe un programa de onboarding asistido para empresas?
+147. [adriana] ¿Existe algún programa de referidos o afiliados?
+148. [juan_dev] ¿La aplicación está disponible para iOS y Android?
+149. [diego273] ¿Cómo cambio mi contraseña?
+150. [rosa] ¿Cuál es el horario de atención del soporte?
+151. [luis2024] ¿Cómo desconecto una integración que ya no necesito?
+152. [laura196] ¿Puedo personalizar el panel de inicio (dashboard)?
+153. [nicolas] ¿Puedo ver el historial completo de pagos en mi cuenta?
+154. [catalina] ¿Qué sucede cuando termina mi período de prueba?
+155. [isabella_biz] ¿Cuentan con certificaciones de seguridad como ISO 27001 o SOC 2?
+156. [beatriz468] ¿Cómo me suscribo a las notificaciones de mantenimiento programado?
+157. [laura99] ¿Qué diferencias hay entre el plan básico y el plan premium?
+158. [lorena] ¿Las actualizaciones se realizan automáticamente o debo hacerlo manualmente?
+159. [sebastian_mx] ¿En qué monedas puedo pagar?
+160. [rosa215] ¿Mis datos permanecen en una región geográfica específica (data residency)?
+161. [jorge577] ¿Con qué frecuencia actualizan los Términos y Condiciones?
+162. [luis] ¿En cuánto tiempo notifican a los usuarios en caso de un incidente de seguridad?
+163. [eduardo_ok] ¿Con qué frecuencia realizan mantenimientos programados?
+164. [andres77] ¿Qué planes de suscripción están disponibles?
+165. [patricia2024] ¿Con qué herramientas o plataformas de terceros se integra el servicio?
+166. [carolina901] ¿Están registrados ante alguna autoridad de protección de datos?
+167. [rafael] ¿Cómo escalo un ticket de soporte si no estoy satisfecho con la respuesta?
+168. [monica_ux] ¿Tienen aplicación móvil disponible?
+169. [maria_ok] ¿Existen límites de llamadas a la API según mi plan?
+170. [david502] ¿Cuánto ahorro si elijo el plan anual?
+171. [roberto160] ¿Mis datos se usan para entrenar modelos de inteligencia artificial?
+172. [beatriz123] ¿Pueden integrarse con un SSO corporativo (SAML, LDAP, Azure AD)?
+173. [sofia94] ¿Puedo hacer pruebas de carga antes de lanzar un proyecto en producción?
+174. [silvia173] ¿Existe un límite en el número de registros o transacciones por mes?
+175. [maria_ok] ¿Cómo cierro sesión en todos mis dispositivos a la vez?
+176. [antonio_biz] ¿Puedo cambiar de plan en cualquier momento?
+177. [diego_co] ¿Puedo solicitar una demostración personalizada del producto?
+178. [monica] ¿Cuáles son las principales funcionalidades de la plataforma?
+179. [miguel] ¿Cómo organizo y etiqueto mis archivos o registros?
+180. [juan] ¿Existe integración nativa con Google Workspace?
+181. [marcela] ¿Es necesario verificar mi correo electrónico al crear la cuenta?
+182. [carolina_ux] ¿Pueden firmar un Acuerdo de Confidencialidad (NDA)?
+183. [juan] ¿En qué formatos puedo exportar la información?
+184. [david_dev] ¿Aceptan pagos con criptomonedas?
+185. [rafael934] ¿Es posible transferir la propiedad de la cuenta a otro administrador?
+186. [juan470] ¿Puedo registrarme con mi cuenta de Google o Microsoft?
+187. [diego_dev] ¿Ofrecen descuentos para organizaciones sin fines de lucro?
+188. [diana] ¿Tienen precios especiales para startups?
+189. [antonio_biz] ¿Perderé el acceso a mis datos al cancelar?
+190. [martin_tech] ¿Puedo pausar mi cuenta en lugar de eliminarla?
+191. [nicolas_tech] ¿Dónde puedo leer los Términos y Condiciones del servicio?
+192. [fernando_tech] ¿Ofrecen capacitación o tutoriales para nuevos usuarios?
+193. [lorena] ¿Puedo cancelar antes de que se renueve mi suscripción?
+194. [alex] ¿El rendimiento de la plataforma se ve afectado si tengo muchos usuarios simultáneos?
+195. [claudia_ar] ¿Existe una versión gratuita o plan freemium?
+196. [gabriel313] ¿Puedo cambiar el correo electrónico asociado a mi cuenta?
+197. [luis388] ¿Cumplen con la Ley de Privacidad del Consumidor de California (CCPA)?
+198. [isabella] ¿Cómo protegen mis datos?
+199. [carlos] ¿Dónde puedo leer la Política de Privacidad?
+200. [pablo_pro] ¿Cumplen con regulaciones sectoriales específicas (HIPAA, PCI-DSS, SOX)?
