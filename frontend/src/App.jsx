@@ -59,7 +59,7 @@ function Welcome() {
   return (
     <div className={styles.welcome}>
       <div className={styles.welcomeIcon}>⬡</div>
-      <h2>Asistente EduTech Pro</h2>
+      <h2>Asistente Plataforma SaaS</h2>
       <p>Pregúntame sobre planes, cursos, certificados, soporte o políticas de la plataforma.</p>
     </div>
   )
@@ -351,7 +351,7 @@ export default function App() {
       <header className={styles.header}>
         <div className={styles.headerIcon}>⬡</div>
         <div className={styles.headerText}>
-          <h1>EduTech Pro</h1>
+          <h1>Plataforma SaaS</h1>
           <p>Asistente RAG · GPT-4o mini</p>
         </div>
         <div className={styles.statusDot} />

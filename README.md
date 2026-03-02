@@ -1,6 +1,6 @@
-# 🤖 EduTech Pro — Chatbot RAG con FastAPI + React + OpenAI
+# 🤖 Plataforma SaaS — Chatbot RAG con FastAPI + React + OpenAI
 
-Sistema de preguntas y respuestas basado en **RAG (Retrieval-Augmented Generation)** sobre un documento FAQ de la plataforma educativa EduTech Pro.
+Sistema de preguntas y respuestas basado en **RAG (Retrieval-Augmented Generation)** sobre un documento FAQ de Plataforma SaaS.
 
 ---
 
@@ -16,7 +16,7 @@ rag-chatbot/
 │   ├── main.py                   ← API REST con FastAPI
 │   ├── requirements.txt
 │   ├── data/
-│   │   └── faq_document.txt      ← Documento fuente (FAQ de EduTech Pro)
+│   │   └── faq_document.txt      ← Documento fuente (FAQ de Plataforma SaaS)
 │   ├── src/
 │   │   ├── build_index.py        ← Pipeline de indexación RAG
 │   │   └── query.py              ← Pipeline de consultas RAG
